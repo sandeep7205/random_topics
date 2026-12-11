@@ -1,6 +1,6 @@
-from src.ingestion.extractor import extract_pdf
-from src.processing.cleaner import clean_page
-from src.processing.chunker import chunk_text
+from src.ingestion.extractor import extract_pdf  #  1. extract_pdf() - Metadata + raw page text
+from src.processing.cleaner import clean_page    #  2. clean_page()  - Clean text (skip empty pages)
+from src.processing.chunker import chunk_text    #  3. 3. chunk_text() - Small overlapping chunks
 
 from dotenv import load_dotenv
 import os
@@ -34,12 +34,12 @@ def run_pipeline(file_path) -> dict:
 
     all_chunks = []
 
-    extract_data = extract_pdf(file_path)
+    extract_data = extract_pdf(file_path) #  - Metadata + raw page text
 
     for i, raw_text in enumerate(extract_data['pages']):
-        clean_data = clean_page(raw_text['text'])
+        clean_data = clean_page(raw_text['text'])  # - Clean text (skip empty pages)
         if clean_data:
-            chunk_texts = chunk_text(clean_data, raw_text['page_number'], 500, 100)
+            chunk_texts = chunk_text(clean_data, raw_text['page_number'], 500, 100)   #  - Small overlapping chunks
             all_chunks.extend(chunk_texts)
 
     del extract_data['pages']
