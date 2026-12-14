@@ -10,3 +10,8 @@ env/
 __pycache__/
 *.pyc
 AGENTS.md
+
+
+# Streamlit agent skills (environment-specific symlinks)
+.agents/skills/developing-with-streamlit
+.claude/skills/developing-with-streamlit

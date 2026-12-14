@@ -1,0 +1,202 @@
+2026-12-12 21:24:22,853 - db_function - INFO - Invalid Query
+2026-12-12 21:27:01,139 - db_function - INFO - Invalid Query
+2026-12-13 00:10:26,460 - db_function - ERROR - Query failed: SELECT COUNT() FROM employees LIMIT 50; | Values: None
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 706, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ') FROM employees LIMIT 50' at line 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/db_function.py", line 125, in fetchQuery
+    cursor.execute(query)
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/cursor_cext.py", line 357, in execute
+    result = self._connection.cmd_query(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 714, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ') FROM employees LIMIT 50' at line 1
+2026-12-13 00:21:28,047 - db_function - ERROR - Query failed: SELECT * FROM employees LIMIT %s OFFSET %s; | Values: None
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 706, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s OFFSET %s' at line 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/db_function.py", line 125, in fetchQuery
+    cursor.execute(query)
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/cursor_cext.py", line 357, in execute
+    result = self._connection.cmd_query(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 714, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s OFFSET %s' at line 1
+2026-12-13 00:22:23,490 - db_function - ERROR - Query failed: SELECT * FROM `employees` LIMIT %s OFFSET %s; | Values: None
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 706, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s OFFSET %s' at line 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/db_function.py", line 125, in fetchQuery
+    cursor.execute(query)
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/cursor_cext.py", line 357, in execute
+    result = self._connection.cmd_query(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 714, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s OFFSET %s' at line 1
+2026-12-13 00:22:52,872 - db_function - ERROR - Query failed: SELECT * FROM `employees` ORDER BY emp_no ASC LIMIT %s OFFSET %s; | Values: None
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 706, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s OFFSET %s' at line 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/db_function.py", line 125, in fetchQuery
+    cursor.execute(query)
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/cursor_cext.py", line 357, in execute
+    result = self._connection.cmd_query(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 714, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s OFFSET %s' at line 1
+2026-12-13 00:22:59,732 - db_function - ERROR - Query failed: SELECT * FROM `employees` ORDER BY emp_no ASC LIMIT %s OFFSET %s; | Values: None
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 706, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s OFFSET %s' at line 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/db_function.py", line 125, in fetchQuery
+    cursor.execute(query)
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/cursor_cext.py", line 357, in execute
+    result = self._connection.cmd_query(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 714, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s OFFSET %s' at line 1
+2026-12-13 00:23:09,778 - db_function - ERROR - Query failed: SELECT * FROM `employees` ORDER BY emp_no ASC LIMIT %s OFFSET %s; | Values: None
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 706, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s OFFSET %s' at line 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/db_function.py", line 125, in fetchQuery
+    cursor.execute(query)
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/cursor_cext.py", line 357, in execute
+    result = self._connection.cmd_query(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 714, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s OFFSET %s' at line 1
+2026-12-13 00:24:06,551 - db_function - ERROR - Query failed: SELECT * FROM `employees` ORDER BY emp_no ASC LIMIT %i OFFSET %i; | Values: None
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 706, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%i OFFSET %i' at line 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/db_function.py", line 125, in fetchQuery
+    cursor.execute(query)
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/cursor_cext.py", line 357, in execute
+    result = self._connection.cmd_query(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 714, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%i OFFSET %i' at line 1
+2026-12-13 00:24:47,376 - db_function - ERROR - Query failed: SELECT * FROM `employees` ORDER BY emp_no ASC LIMIT {page_size} OFFSET %i; | Values: None
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 706, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '{page_size} OFFSET %i' at line 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/db_function.py", line 125, in fetchQuery
+    cursor.execute(query)
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/cursor_cext.py", line 357, in execute
+    result = self._connection.cmd_query(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 714, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '{page_size} OFFSET %i' at line 1
+2026-12-13 00:24:51,463 - db_function - ERROR - Query failed: SELECT * FROM `employees` ORDER BY emp_no ASC LIMIT 100 OFFSET %i; | Values: None
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 706, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%i' at line 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/db_function.py", line 125, in fetchQuery
+    cursor.execute(query)
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/cursor_cext.py", line 357, in execute
+    result = self._connection.cmd_query(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 714, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%i' at line 1
+2026-12-13 00:25:09,929 - db_function - ERROR - Query failed: SELECT * FROM `employees` ORDER BY emp_no ASC LIMIT %s OFFSET %s; | Values: None
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 706, in cmd_query
+    self._cmysql.query(
+_mysql_connector.MySQLInterfaceError: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s OFFSET %s' at line 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/db_function.py", line 125, in fetchQuery
+    cursor.execute(query)
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/cursor_cext.py", line 357, in execute
+    result = self._connection.cmd_query(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/opentelemetry/context_propagation.py", line 97, in wrapper
+    return method(cnx, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sandeepkumarmishra/skm-py/random_topics/programs_projects/projects/db_crud/.venv/lib/python3.12/site-packages/mysql/connector/connection_cext.py", line 714, in cmd_query
+    raise get_mysql_exception(
+mysql.connector.errors.ProgrammingError: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s OFFSET %s' at line 1
